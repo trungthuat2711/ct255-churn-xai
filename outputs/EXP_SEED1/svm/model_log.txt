@@ -4,7 +4,7 @@ MODEL LOG: SVM (RBF)  |  EXP_SEED1
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 1 --exp-name EXP_SEED1
-Thời điểm      : 2026-11-17 10:33:38
+Thời điểm      : 2026-12-01 13:55:45
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -128,9 +128,9 @@ Thời điểm      : 2026-11-17 10:33:38
 
   threshold: 0.310000
   source: tuned: max F1 on validation set
-  train_seconds: 7.764671
-  inference_seconds_per_sample: 0.000787
-  total_seconds: 38.024463
+  train_seconds: 5.205987
+  inference_seconds_per_sample: 0.001845
+  total_seconds: 43.670442
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

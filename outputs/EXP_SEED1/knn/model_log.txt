@@ -4,7 +4,7 @@ MODEL LOG: k-NN  |  EXP_SEED1
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 1 --exp-name EXP_SEED1
-Thời điểm      : 2026-11-17 10:33:45
+Thời điểm      : 2026-12-01 13:55:54
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -121,9 +121,9 @@ Thời điểm      : 2026-11-17 10:33:45
 
   threshold: 0.280000
   source: tuned: max F1 on validation set
-  train_seconds: 0.003513
-  inference_seconds_per_sample: 0.000193
-  total_seconds: 6.728672
+  train_seconds: 0.005921
+  inference_seconds_per_sample: 0.000341
+  total_seconds: 9.756625
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

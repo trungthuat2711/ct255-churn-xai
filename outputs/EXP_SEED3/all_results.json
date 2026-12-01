@@ -192,9 +192,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 2.4081227779388428,
-        "inference_seconds_per_sample": 3.3750865711566827e-06,
-        "total_seconds": 9.601893186569214
+        "train_seconds": 3.740771770477295,
+        "inference_seconds_per_sample": 5.081073877403633e-06,
+        "total_seconds": 12.851056814193726
       },
       "metrics": {
         "train": {
@@ -478,9 +478,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 0.5485720634460449,
-        "inference_seconds_per_sample": 3.7280611318421753e-06,
-        "total_seconds": 7.4696385860443115
+        "train_seconds": 0.7504212856292725,
+        "inference_seconds_per_sample": 5.691926305052065e-06,
+        "total_seconds": 9.635263681411743
       },
       "metrics": {
         "train": {
@@ -770,9 +770,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 1.7059838771820068,
-        "inference_seconds_per_sample": 6.243757866560947e-05,
-        "total_seconds": 11.885128736495972
+        "train_seconds": 4.6785666942596436,
+        "inference_seconds_per_sample": 0.00023008949626329692,
+        "total_seconds": 18.585700750350952
       },
       "metrics": {
         "train": {
@@ -803,7 +803,7 @@
           "ks_statistic": 0.5473512056327894,
           "log_loss": 0.4956154911780449,
           "brier_score": 0.16546566731877174,
-          "ece_10bins": 0.1624570430984672,
+          "ece_10bins": 0.16245704309846723,
           "lift_top10pct": 2.8281723951839512,
           "recall_top10pct": 0.28287461773700306,
           "lift_top20pct": 2.5453551556655563,
@@ -851,7 +851,7 @@
           "roc_auc": 0.8405529287882229,
           "gini": 0.6811058575764457,
           "ks_statistic": 0.5354200648318296,
-          "log_loss": 0.4984858519399758,
+          "log_loss": 0.4984858519399757,
           "brier_score": 0.16580878559112444,
           "ece_10bins": 0.15508498796249748,
           "lift_top10pct": 2.96218487394958,
@@ -1001,11 +1001,11 @@
         },
         "brier_score": {
           "mean": 0.16893545733605383,
-          "std": 0.0050493638644219345
+          "std": 0.005049363864421955
         },
         "ece_10bins": {
-          "mean": 0.16376562965308591,
-          "std": 0.008033816836461963
+          "mean": 0.163765629653086,
+          "std": 0.008033816836461953
         },
         "lift_top10pct": {
           "mean": 2.7916158961521775,
@@ -1087,9 +1087,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 1.8347711563110352,
-        "inference_seconds_per_sample": 2.0186896016193332e-05,
-        "total_seconds": 13.972237825393677
+        "train_seconds": 2.3914833068847656,
+        "inference_seconds_per_sample": 2.5669846490734093e-05,
+        "total_seconds": 18.65627145767212
       },
       "metrics": {
         "train": {
@@ -1394,9 +1394,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 8.551085472106934,
-        "inference_seconds_per_sample": 7.085718949523016e-06,
-        "total_seconds": 35.17467403411865
+        "train_seconds": 9.493481397628784,
+        "inference_seconds_per_sample": 1.4164500239895455e-05,
+        "total_seconds": 40.91200518608093
       },
       "metrics": {
         "train": {
@@ -1684,9 +1684,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 7.690247535705566,
-        "inference_seconds_per_sample": 0.0021589147528492027,
-        "total_seconds": 44.690260887145996
+        "train_seconds": 8.692246913909912,
+        "inference_seconds_per_sample": 0.002637446730419454,
+        "total_seconds": 51.52137064933777
       },
       "metrics": {
         "train": {
@@ -1958,9 +1958,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 0.006094694137573242,
-        "inference_seconds_per_sample": 0.0002512828604899204,
-        "total_seconds": 7.984288215637207
+        "train_seconds": 0.007530689239501953,
+        "inference_seconds_per_sample": 0.0007255654372248436,
+        "total_seconds": 13.022123575210571
       },
       "metrics": {
         "train": {

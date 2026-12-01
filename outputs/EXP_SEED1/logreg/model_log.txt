@@ -4,7 +4,7 @@ MODEL LOG: Logistic Regression  |  EXP_SEED1
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 1 --exp-name EXP_SEED1
-Thời điểm      : 2026-11-17 10:31:52
+Thời điểm      : 2026-12-01 13:53:56
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -127,9 +127,9 @@ Thời điểm      : 2026-11-17 10:31:52
 
   threshold: 0.580000
   source: tuned: max F1 on validation set
-  train_seconds: 1.693693
-  inference_seconds_per_sample: 0.000004
-  total_seconds: 8.909482
+  train_seconds: 2.029155
+  inference_seconds_per_sample: 0.000002
+  total_seconds: 7.991481
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

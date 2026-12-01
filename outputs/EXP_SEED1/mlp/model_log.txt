@@ -4,7 +4,7 @@ MODEL LOG: MLP (Neural Net)  |  EXP_SEED1
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 1 --exp-name EXP_SEED1
-Thời điểm      : 2026-11-17 10:33:00
+Thời điểm      : 2026-12-01 13:55:01
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -140,9 +140,9 @@ Thời điểm      : 2026-11-17 10:33:00
 
   threshold: 0.280000
   source: tuned: max F1 on validation set
-  train_seconds: 8.165342
-  inference_seconds_per_sample: 0.000040
-  total_seconds: 34.374556
+  train_seconds: 6.232078
+  inference_seconds_per_sample: 0.000025
+  total_seconds: 26.173208
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

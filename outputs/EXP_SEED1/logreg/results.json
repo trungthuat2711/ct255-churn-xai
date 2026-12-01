@@ -29,9 +29,9 @@
     "source": "tuned: max F1 on validation set"
   },
   "timing": {
-    "train_seconds": 1.693692684173584,
-    "inference_seconds_per_sample": 3.576447897722232e-06,
-    "total_seconds": 8.909481525421143
+    "train_seconds": 2.0291545391082764,
+    "inference_seconds_per_sample": 2.2066832434801113e-06,
+    "total_seconds": 7.991481065750122
   },
   "metrics": {
     "train": {

@@ -4,7 +4,7 @@ MODEL LOG: XGBoost  |  EXP_SEED1
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 1 --exp-name EXP_SEED1
-Thời điểm      : 2026-11-17 10:32:26
+Thời điểm      : 2026-12-01 13:54:35
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -155,9 +155,9 @@ Thời điểm      : 2026-11-17 10:32:26
 
   threshold: 0.420000
   source: tuned: max F1 on validation set
-  train_seconds: 1.838922
-  inference_seconds_per_sample: 0.000019
-  total_seconds: 14.097809
+  train_seconds: 2.341014
+  inference_seconds_per_sample: 0.000074
+  total_seconds: 16.120680
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

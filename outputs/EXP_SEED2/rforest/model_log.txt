@@ -4,7 +4,7 @@ MODEL LOG: Random Forest  |  EXP_SEED2
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 2 --exp-name EXP_SEED2
-Thời điểm      : 2026-11-17 10:34:26
+Thời điểm      : 2026-12-01 13:56:55
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -133,9 +133,9 @@ Thời điểm      : 2026-11-17 10:34:26
 
   threshold: 0.580000
   source: tuned: max F1 on validation set
-  train_seconds: 4.296547
-  inference_seconds_per_sample: 0.000199
-  total_seconds: 16.459674
+  train_seconds: 5.142243
+  inference_seconds_per_sample: 0.000242
+  total_seconds: 20.513650
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

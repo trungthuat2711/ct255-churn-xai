@@ -4,7 +4,7 @@ MODEL LOG: Decision Tree  |  EXP_SEED1
 ==============================================================================
 
 Lệnh chạy      : python run_experiment.py --model-name all --cv-folds 5 --tune-threshold --random-state 1 --exp-name EXP_SEED1
-Thời điểm      : 2026-11-17 10:31:59
+Thời điểm      : 2026-12-01 13:54:02
 
 ------------------------------------------------------------------------------
 1. THÔNG TIN DỮ LIỆU
@@ -127,9 +127,9 @@ Thời điểm      : 2026-11-17 10:31:59
 
   threshold: 0.540000
   source: tuned: max F1 on validation set
-  train_seconds: 0.513604
-  inference_seconds_per_sample: 0.000004
-  total_seconds: 7.629818
+  train_seconds: 0.417906
+  inference_seconds_per_sample: 0.000003
+  total_seconds: 6.132638
 
 ------------------------------------------------------------------------------
 6. KẾT QUẢ TRAIN / VAL / TEST

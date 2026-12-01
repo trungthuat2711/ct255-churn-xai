@@ -192,9 +192,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 2.566225290298462,
-        "inference_seconds_per_sample": 3.940590397528167e-06,
-        "total_seconds": 9.641280174255371
+        "train_seconds": 3.9366371631622314,
+        "inference_seconds_per_sample": 6.244739291513956e-06,
+        "total_seconds": 14.685078620910645
       },
       "metrics": {
         "train": {
@@ -478,9 +478,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 0.7580742835998535,
-        "inference_seconds_per_sample": 4.968379219006443e-06,
-        "total_seconds": 7.94646954536438
+        "train_seconds": 0.8093078136444092,
+        "inference_seconds_per_sample": 5.056369042379625e-06,
+        "total_seconds": 11.106089115142822
       },
       "metrics": {
         "train": {
@@ -770,9 +770,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 4.2965474128723145,
-        "inference_seconds_per_sample": 0.00019926429217888836,
-        "total_seconds": 16.45967435836792
+        "train_seconds": 5.142243146896362,
+        "inference_seconds_per_sample": 0.0002415153132507021,
+        "total_seconds": 20.5136501789093
       },
       "metrics": {
         "train": {
@@ -803,7 +803,7 @@
           "ks_statistic": 0.5377119706908478,
           "log_loss": 0.5020717427164529,
           "brier_score": 0.16832500108804022,
-          "ece_10bins": 0.16628540020260021,
+          "ece_10bins": 0.1662854002026002,
           "lift_top10pct": 2.79759755847926,
           "recall_top10pct": 0.2798165137614679,
           "lift_top20pct": 2.5262458827251244,
@@ -853,7 +853,7 @@
           "ks_statistic": 0.4887989593871947,
           "log_loss": 0.5314653624096164,
           "brier_score": 0.18039367635414247,
-          "ece_10bins": 0.16817788207138032,
+          "ece_10bins": 0.1681778820713803,
           "lift_top10pct": 2.7467532467532467,
           "recall_top10pct": 0.2727272727272727,
           "lift_top20pct": 2.272727272727273,
@@ -997,15 +997,15 @@
         },
         "log_loss": {
           "mean": 0.5076587215418316,
-          "std": 0.013644050483256853
+          "std": 0.013644050483256865
         },
         "brier_score": {
           "mean": 0.1706986769482646,
-          "std": 0.005880209690721433
+          "std": 0.005880209690721424
         },
         "ece_10bins": {
           "mean": 0.16414930033522981,
-          "std": 0.005895696979326892
+          "std": 0.005895696979326885
         },
         "lift_top10pct": {
           "mean": 2.7388808143342547,
@@ -1087,9 +1087,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 1.9982659816741943,
-        "inference_seconds_per_sample": 2.152061868509221e-05,
-        "total_seconds": 13.048059463500977
+        "train_seconds": 2.9369590282440186,
+        "inference_seconds_per_sample": 3.09514356387093e-05,
+        "total_seconds": 19.737804651260376
       },
       "metrics": {
         "train": {
@@ -1394,9 +1394,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 8.570357322692871,
-        "inference_seconds_per_sample": 1.4396658004641618e-05,
-        "total_seconds": 39.21721029281616
+        "train_seconds": 9.135114192962646,
+        "inference_seconds_per_sample": 1.4012548583377921e-05,
+        "total_seconds": 42.44046187400818
       },
       "metrics": {
         "train": {
@@ -1684,9 +1684,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 8.054165601730347,
-        "inference_seconds_per_sample": 0.002052710697615375,
-        "total_seconds": 42.98314714431763
+        "train_seconds": 9.029477596282959,
+        "inference_seconds_per_sample": 0.002988182288522497,
+        "total_seconds": 51.59310984611511
       },
       "metrics": {
         "train": {
@@ -1958,9 +1958,9 @@
         "source": "tuned: max F1 on validation set"
       },
       "timing": {
-        "train_seconds": 0.004995822906494141,
-        "inference_seconds_per_sample": 0.00023869997732515788,
-        "total_seconds": 7.812140941619873
+        "train_seconds": 0.00946497917175293,
+        "inference_seconds_per_sample": 0.00032925521168326383,
+        "total_seconds": 9.170593500137329
       },
       "metrics": {
         "train": {
